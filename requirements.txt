@@ -1,0 +1,7 @@
+customtkinter==5.2.2
+SQLAlchemy==2.0.36
+pyinstaller>=6.11
+python-dateutil==2.9.0.post0
+Pillow>=11.0
+tkcalendar==1.6.1
+anthropic>=0.40

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/backups/*.db
+data/logs/*.log
+data/attachments/
+data/vault/
+data/exports/
+build/
+dist/
+*.spec
+.vscode/
